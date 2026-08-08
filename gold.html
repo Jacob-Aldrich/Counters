@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101216">
+    <meta name="description" content="A tactile tabletop-style gold counter.">
+    <title>Gold Counter | Battle Board</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="gold">
+    <a class="skip-link" href="#main-content">Skip to counter</a>
+
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Battle Board home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>BATTLE BOARD</span>
+        </a>
+        <nav class="site-nav" aria-label="Counter pages">
+          <a class="nav-link" href="index.html">Player</a>
+          <a class="nav-link active" href="gold.html" aria-current="page">Gold</a>
+          <a class="nav-link" href="villain.html">Villains</a>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <section class="page-heading" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow eyebrow-gold">TREASURY</p>
+            <h1 id="page-title">Count every coin.</h1>
+            <p class="page-intro">A dedicated four-wheel gold counter, kept separate from the action.</p>
+          </div>
+          <div class="value-key" aria-label="Counter reading guide">
+            <span class="key-preview">2</span>
+            <span class="key-current key-current-gold">3</span>
+            <span class="key-preview">4</span>
+            <strong>Read the middle</strong>
+          </div>
+        </section>
+
+        <section class="counter-section gold-section" aria-label="Gold counter controls">
+          <div id="gold-counter"></div>
+          <div class="section-actions">
+            <p>Tap a faint digit to turn that wheel, or use &minus; and + to change the total one coin at a time.</p>
+            <button class="text-button text-button-gold" type="button" data-page-action="reset-gold">Reset gold</button>
+          </div>
+          <noscript><p class="noscript">JavaScript is required to adjust and save this counter.</p></noscript>
+        </section>
+      </main>
+
+      <footer>
+        <p>Saved automatically on this device.</p>
+        <p class="footer-mark footer-mark-gold">FORTUNE FAVORS THE PREPARED</p>
+      </footer>
+    </div>
+
+    <div id="live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

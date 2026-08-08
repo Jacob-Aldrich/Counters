@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101216">
+    <meta name="description" content="A tactile tabletop-style player counter for HP, Block, and Energy.">
+    <title>Player Counter | Battle Board</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="player">
+    <a class="skip-link" href="#main-content">Skip to counters</a>
+
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Battle Board home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>BATTLE BOARD</span>
+        </a>
+        <nav class="site-nav" aria-label="Counter pages">
+          <a class="nav-link active" href="index.html" aria-current="page">Player</a>
+          <a class="nav-link" href="gold.html">Gold</a>
+          <a class="nav-link" href="villain.html">Villains</a>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <section class="page-heading" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">PLAYER BOARD</p>
+            <h1 id="page-title">Keep the fight in view.</h1>
+            <p class="page-intro">Track HP, Block, and Energy on one tactile counter. The bright middle row is your current value.</p>
+          </div>
+          <div class="value-key" aria-label="Counter reading guide">
+            <span class="key-preview">8</span>
+            <span class="key-current">9</span>
+            <span class="key-preview">0</span>
+            <strong>Read the middle</strong>
+          </div>
+        </section>
+
+        <section class="counter-section" aria-label="Player counter controls">
+          <div id="player-counter"></div>
+          <div class="section-actions">
+            <p>Use the &minus; and + buttons, arrow keys, or tap the faint digits to turn each wheel.</p>
+            <button class="text-button" type="button" data-page-action="reset-player">Reset player</button>
+          </div>
+          <noscript><p class="noscript">JavaScript is required to adjust and save these counters.</p></noscript>
+        </section>
+      </main>
+
+      <footer>
+        <p>Saved automatically on this device.</p>
+        <p class="footer-mark">CENTER ROW = CURRENT VALUE</p>
+      </footer>
+    </div>
+
+    <div id="live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

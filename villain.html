@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101216">
+    <meta name="description" content="Track up to four tabletop villains side by side.">
+    <title>Villain Counters | Battle Board</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="villain">
+    <a class="skip-link" href="#main-content">Skip to counters</a>
+
+    <div class="site-shell site-shell-wide">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Battle Board home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>BATTLE BOARD</span>
+        </a>
+        <nav class="site-nav" aria-label="Counter pages">
+          <a class="nav-link" href="index.html">Player</a>
+          <a class="nav-link" href="gold.html">Gold</a>
+          <a class="nav-link active" href="villain.html" aria-current="page">Villains</a>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <section class="page-heading villain-heading" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow eyebrow-villain">ENEMY LINE</p>
+            <h1 id="page-title">Face up to four.</h1>
+            <p class="page-intro">Give each villain a name and track its HP and Block. Villains stack vertically so the whole encounter is easy to scan.</p>
+          </div>
+          <div class="villain-actions">
+            <span id="villain-count" class="count-badge" aria-live="polite">1 / 4 deployed</span>
+            <button class="primary-button" id="add-villain" type="button" data-page-action="add-villain">Add villain</button>
+          </div>
+        </section>
+
+        <section class="counter-section villain-section" aria-label="Villain counter controls">
+          <div id="villain-list" class="villain-list"></div>
+          <button class="text-button" type="button" data-page-action="reset-villains">Reset villains</button>
+          <noscript><p class="noscript">JavaScript is required to add, adjust, and save villain counters.</p></noscript>
+        </section>
+      </main>
+
+      <footer>
+        <p>Saved automatically on this device.</p>
+        <p class="footer-mark footer-mark-villain">KNOW YOUR ENEMY</p>
+      </footer>
+    </div>
+
+    <div id="live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
